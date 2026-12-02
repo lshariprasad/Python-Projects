@@ -1,4 +1,11 @@
-# Python projects and games
+Pyhton Games
+.in method
+
+---
+
+> Historical README content is retained above. The following section is the current repository guide, added without removing existing material.
+
+## Current repository guide (2026-12-02)
 
 A small collection of standalone Python practice projects and games. Each script can be explored independently.
 
